@@ -1,0 +1,789 @@
+{
+  "cases": [
+    {
+      "actual": [
+        10,
+        20,
+        30,
+        60,
+        90,
+        120
+      ],
+      "case": "resolutions_table",
+      "expected": [
+        10,
+        20,
+        30,
+        60,
+        90,
+        120
+      ],
+      "pass": true
+    },
+    {
+      "actual": 30,
+      "case": "default_resolution_30",
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "genesis_resolution_10",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 60,
+      "case": "res_disagree_coarsens",
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "actual": 20,
+      "case": "res_disagree_coarsens_any_seq",
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "actual": 120,
+      "case": "res_disagree_clamps_coarsest",
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "actual": 20,
+      "case": "res_agree_finer_every_8th",
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "actual": 30,
+      "case": "res_agree_unchanged_off_cycle",
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "res_agree_clamps_finest",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 45,
+      "case": "res_invalid_prev_unchanged",
+      "expected": 45,
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "round_epoch_stays",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": 90,
+      "case": "round_down_below_half",
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "actual": 120,
+      "case": "round_midway_up",
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "actual": 90,
+      "case": "round_exact_bin",
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "actual": 90,
+      "case": "round_just_above_bin",
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "actual": 101,
+      "case": "eff_prior_plus_one_binds",
+      "expected": 101,
+      "pass": true
+    },
+    {
+      "actual": 120,
+      "case": "eff_rounded_wins",
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "eff_epoch_stays",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": [
+        101,
+        false
+      ],
+      "case": "accept_no_consensus_time",
+      "expected": [
+        101,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        120,
+        true
+      ],
+      "case": "accept_consensus_time",
+      "expected": [
+        120,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "close_agree_flag_clear",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "close_agree_flag_set",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 15,
+      "case": "participants_needed_75_of_20",
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "actual": 2,
+      "case": "participants_needed_rounds",
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "case": "participants_needed_at_least_one",
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "actual": [
+        120,
+        true
+      ],
+      "case": "ct_vote_consensus_75",
+      "expected": [
+        120,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        120,
+        false
+      ],
+      "case": "ct_vote_below_75_no_consensus",
+      "expected": [
+        120,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        90,
+        false
+      ],
+      "case": "ct_vote_tie_earliest_wins",
+      "expected": [
+        90,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        false
+      ],
+      "case": "ct_vote_below_vote_threshold_none",
+      "expected": [
+        0,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        false
+      ],
+      "case": "ct_vote_late_weight_raises_bar",
+      "expected": [
+        0,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        50,
+        null
+      ],
+      "case": "avalanche_init_stays",
+      "expected": [
+        50,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        65,
+        "mid"
+      ],
+      "case": "avalanche_init_to_mid",
+      "expected": [
+        65,
+        "mid"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        50,
+        null
+      ],
+      "case": "avalanche_min_rounds_gate",
+      "expected": [
+        50,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        70,
+        "late"
+      ],
+      "case": "avalanche_mid_to_late",
+      "expected": [
+        70,
+        "late"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        95,
+        "stuck"
+      ],
+      "case": "avalanche_late_to_stuck",
+      "expected": [
+        95,
+        "stuck"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        95,
+        null
+      ],
+      "case": "avalanche_stuck_loops",
+      "expected": [
+        95,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "disputed_strict_greater",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "disputed_above_threshold",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "disputed_exact_pct_not_enough",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "disputed_nonproposing_majority",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "disputed_nonproposing_tie_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "proposal_fresh_19s",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "proposal_stale_at_20s",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "own_fresh_11s",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "own_stale_at_12s",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "close_others_closed",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "close_idle_no_tx",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "close_idle_not_yet",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "close_min_close_gate",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "close_twice_as_fast_gate",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "close_normal",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "close_unexpected_prev_round",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "reached_67_exact",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "reached_66_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "reached_count_self_tips",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "reached_count_self_still_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "reached_alone_before_max_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "reached_alone_after_max_yes",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "reached_stalled_yes",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": "No",
+      "case": "check_too_early_no",
+      "expected": "No",
+      "pass": true
+    },
+    {
+      "actual": "Yes",
+      "case": "check_yes",
+      "expected": "Yes",
+      "pass": true
+    },
+    {
+      "actual": "No",
+      "case": "check_below_67_no",
+      "expected": "No",
+      "pass": true
+    },
+    {
+      "actual": "MovedOn",
+      "case": "check_moved_on",
+      "expected": "MovedOn",
+      "pass": true
+    },
+    {
+      "actual": "No",
+      "case": "check_few_proposers_slowdown",
+      "expected": "No",
+      "pass": true
+    },
+    {
+      "actual": "Yes",
+      "case": "check_few_proposers_after_wait_yes",
+      "expected": "Yes",
+      "pass": true
+    },
+    {
+      "actual": "Expired",
+      "case": "check_expired_clamped_max",
+      "expected": "Expired",
+      "pass": true
+    },
+    {
+      "actual": "No",
+      "case": "check_not_expired_at_bound",
+      "expected": "No",
+      "pass": true
+    },
+    {
+      "actual": "Expired",
+      "case": "check_expired_floor_15s",
+      "expected": "Expired",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "val_current_ok",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "val_sign_too_early_strict",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "val_sign_early_edge_ok",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "val_sign_too_late_strict",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "val_seen_epoch_exempt",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "val_seen_too_far_future",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 3,
+      "case": "trusted_full_count",
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "actual": 2,
+      "case": "trusted_full_count_seq",
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "actual": 4,
+      "case": "negative_unl_drops_listed",
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "actual": 5,
+      "case": "negative_unl_unknown_master_kept",
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "actual": 24,
+      "case": "quorum_35",
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "actual": 14,
+      "case": "quorum_20",
+      "expected": 14,
+      "pass": true
+    },
+    {
+      "actual": 3,
+      "case": "quorum_3",
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "case": "quorum_1",
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "actual": 21,
+      "case": "quorum_effective_shrinks_floor_binds",
+      "expected": 21,
+      "pass": true
+    },
+    {
+      "actual": 67,
+      "case": "quorum_100_float32_ceil",
+      "expected": 67,
+      "pass": true
+    },
+    {
+      "actual": 5,
+      "case": "quorum_override",
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "actual": null,
+      "case": "quorum_disabled_unavailable",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "actual": 24,
+      "case": "quorum_available_enough",
+      "expected": 24,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "voting_gate_flag_and_quorum",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "voting_gate_below_quorum_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "voting_gate_not_flag_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "voting_gate_disabled_quorum_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "flag_ledger_256",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "flag_ledger_255_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "voting_ledger_255",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "voting_ledger_256_no",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 27,
+      "case": "amend_threshold_prefix_35",
+      "expected": 27,
+      "pass": true
+    },
+    {
+      "actual": 23,
+      "case": "amend_threshold_postfix_35",
+      "expected": 23,
+      "pass": true
+    },
+    {
+      "actual": 67,
+      "case": "amend_threshold_postfix_100",
+      "expected": 67,
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "case": "amend_threshold_at_least_one",
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "amend_prefix_equal_passes",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "amend_postfix_equal_fails",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "amend_postfix_above_passes",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "amend_single_validator_equal_passes",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "amend_absent_votes_never_pass",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": 65536,
+      "case": "amend_action_got_majority",
+      "expected": 65536,
+      "pass": true
+    },
+    {
+      "actual": null,
+      "case": "amend_action_got_needs_local_up",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "actual": 131072,
+      "case": "amend_action_lost_majority",
+      "expected": 131072,
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "case": "amend_action_held_enables",
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "actual": null,
+      "case": "amend_action_held_not_yet",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "actual": null,
+      "case": "amend_action_enabled_skipped",
+      "expected": null,
+      "pass": true
+    },
+    {
+      "actual": 1209600,
+      "case": "amend_hold_two_weeks_seconds",
+      "expected": 1209600,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "trusted_vote_cached_23h",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "trusted_vote_expired_after_24h",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": false,
+      "case": "trusted_vote_never_seen",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "actual": "6f9aeef5d5d09ae39a786c07e96b93933c190118862870c2ba76d924c426389f",
+      "case": "constants_canonical_sha256_full",
+      "expected": "6f9aeef5d5d09ae39a786c07e96b93933c190118862870c2ba76d924c426389f",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "6f9aeef5d5d09ae39a786c07e96b93933c190118862870c2ba76d924c426389f",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
